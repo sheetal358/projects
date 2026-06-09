@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;InstagramAutomation/src/main/resources/Excel/Data.xlsx&apos;" deleteContents="false" description="Delete resource &apos;InstagramAutomation/src/main/resources/Excel/Data.xlsx&apos;" element1="/InstagramAutomation/src/main/resources/Excel/Data.xlsx" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1724417817198"/>
+</session>

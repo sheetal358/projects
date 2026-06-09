@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-08-24T12:04:32Z" name="Default suite" finished-at="2024-08-24T12:06:13Z" duration-ms="101028">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2024-08-24T12:04:32Z" name="Default test" finished-at="2024-08-24T12:06:13Z" duration-ms="101028">
+      <class name="com.instagram.test.TestRunner1">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:04:32Z" name="setUpClass" finished-at="2024-08-24T12:04:33Z" duration-ms="667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:04:33Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-08-24T12:04:53Z" duration-ms="20226" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Users log in with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To check the login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:04:53Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-08-24T12:05:02Z" duration-ms="8377" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Users log in with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To check the login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:05:02Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-08-24T12:05:13Z" duration-ms="11162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Users log in with valid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To check the login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:05:13Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-08-24T12:05:21Z" duration-ms="8296" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Users log in with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To check the login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:05:21Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-08-24T12:05:35Z" duration-ms="13648" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Users log in with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To check the login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:05:35Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-08-24T12:05:59Z" duration-ms="24074" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with no network"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To check the login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:05:59Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-08-24T12:06:13Z" duration-ms="14231" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Request Password Reset with Valid Email"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To check the login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.instagram.test.TestRunner1@2184b4f4]" started-at="2024-08-24T12:06:13Z" name="tearDownClass" finished-at="2024-08-24T12:06:13Z" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.instagram.test.TestRunner1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

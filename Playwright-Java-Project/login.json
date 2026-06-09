@@ -1,0 +1,18 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://freelance-learn-automation.vercel.app",
+      "localStorage": [
+        {
+          "name": "jwt",
+          "value": "{\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2M2QxN2EwMDFlN2E0NWRiMmQ4MGFlNGQiLCJpYXQiOjE3Nzk2ODI2NjJ9.a9m3_FrYdYe9LvHKHldcIzU1tLMvoSAbRmVVb4AoJg8\",\"user\":{\"_id\":\"63d17a001e7a45db2d80ae4d\",\"name\":\"Admin Manager\",\"email\":\"admin@email.com\",\"interests\":[\"63d1760f129d0b808b9bee6c\",\"63d176db129d0b808b9bee92\",\"63d176e3129d0b808b9bee96\"],\"enrolled_courses\":[],\"role\":1,\"state\":\"Jammu and Kashmir\",\"gender\":\"Male\",\"hobbies\":[\"Reading\",\"Swimming\"]}}"
+        },
+        {
+          "name": "cart",
+          "value": "[{\"_id\":\"6a1078b6416ceeaa32c02947\",\"name\":\"Playwright checkpointJC\",\"description\":\"Curso de Playwright para aprender a automatizar pruebas de software con esta poderosa herramienta de Microsoft. En este curso, aprenderás desde los conceptos básicos hasta las técnicas avanzadas de automatización utilizando Playwright. Descubre cómo crear pruebas confiables y eficientes para aplicaciones web modernas, y lleva tus habilidades de automatización al siguiente nivel con Playwright.\",\"instructorName\":\"Tech Thread\",\"price\":999,\"startDate\":\"2026-06-21T15:39:31.000Z\",\"endDate\":\"2026-07-21T15:39:31.000Z\",\"enrolledUsers\":[],\"isActive\":true,\"isPermanent\":true,\"createdAt\":\"2026-05-22T15:39:34.497Z\",\"updatedAt\":\"2026-05-22T15:39:42.377Z\",\"__v\":0}]"
+        }
+      ]
+    }
+  ]
+}

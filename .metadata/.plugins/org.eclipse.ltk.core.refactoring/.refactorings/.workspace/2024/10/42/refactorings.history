@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Asset-mgmt&apos; to &apos;Asset-Management-Software&apos;" description="Rename resource &apos;Asset-mgmt&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/Asset-mgmt" name="Asset-Management-Software" stamp="1729236772531" updateReferences="true"/>
+</session>

@@ -1,0 +1,24 @@
+{
+  "store": {
+    "book": [
+      {
+        "category": "fiction",
+        "author": "J.K. Rowling",
+        "title": "Harry Potter and the Philosopher's Stone",
+        "price": 29.99,
+        "published": "1997-06-26"
+      },
+      {
+        "category": "science",
+        "author": "Stephen Hawking",
+        "title": "A Brief History of Time",
+        "price": 15.99,
+        "published": "1988-03-01"
+      }
+    ],
+    "bicycle": {
+      "color": "red",
+      "price": 19.95
+    }
+  }
+}

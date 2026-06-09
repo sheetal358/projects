@@ -1,0 +1,6 @@
+com\assetmanagement\ui\ProfileUpdateView.class
+com\assetmanagement\ui\MainApp.class
+com\assetmanagement\ui\LoginView.class
+com\assetmanagement\util\ReportGenerator.class
+com\assetmanagement\ui\Session.class
+com\assetmanagement\service\AssetService.class
